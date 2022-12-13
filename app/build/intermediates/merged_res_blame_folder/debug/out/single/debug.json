@@ -1,0 +1,142 @@
+[
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\drawable_no_photo.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\drawable\\no_photo.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\drawable_plus.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\drawable\\plus.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_espace_ajout.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\activity_espace_ajout.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_ajout_porte_t.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\activity_ajout_porte_t.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_ajout_espace.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\activity_ajout_espace.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_modif_espace.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\activity_modif_espace.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\drawable_home.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\drawable\\home.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\drawable_reglage.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\drawable\\reglage.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_ajout_batiment.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\activity_ajout_batiment.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_ajout_porte_choix_mur1.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\activity_ajout_porte_choix_mur1.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_vueajoutbatiment.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\vueajoutbatiment.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_list_batiment.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\list_batiment.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_carrousel.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\activity_carrousel.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_page_espace.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\activity_page_espace.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_list_espace_porte.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\activity_list_espace_porte.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\guill\\OneDrive\\Documents\\fac S5\\ProjetAndroid_Renard\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    }
+]

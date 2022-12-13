@@ -1,0 +1,134 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.projetandroid_renard"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml
+10
+11    <application
+11-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:5:5-52:19
+12        android:allowBackup="true"
+12-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:6:13-39
+13        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+13-->[androidx.core:core:1.8.0] C:\Users\guill\.gradle\caches\transforms-3\f8a81c0f0333ed13e9cf670aadd07d46\transformed\core-1.8.0\AndroidManifest.xml:24:18-86
+14        android:debuggable="true"
+15        android:icon="@mipmap/ic_launcher"
+15-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:7:13-47
+16        android:label="@string/app_name"
+16-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:8:13-45
+17        android:roundIcon="@mipmap/ic_launcher_round"
+17-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:9:13-58
+18        android:supportsRtl="true"
+18-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:10:13-39
+19        android:testOnly="true"
+20        android:theme="@style/Theme.ProjetAndroid_Renard" >
+20-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:11:13-62
+21        <activity
+21-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:12:9-15:42
+22            android:name="com.example.projetandroid_renard.ListEspacePorte"
+22-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:13:17-48
+23            android:exported="true"
+23-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:15:17-40
+24            android:label="@string/titre_ListEspacePorte" />
+24-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:14:17-62
+25        <activity
+25-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:16:9-19:42
+26            android:name="com.example.projetandroid_renard.ajoutPorteT"
+26-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:17:17-44
+27            android:exported="true"
+27-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:19:17-40
+28            android:label="@string/titre_ajoutPorteT" />
+28-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:18:17-58
+29        <activity
+29-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:20:9-23:42
+30            android:name="com.example.projetandroid_renard.ModifEspace"
+30-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:21:17-44
+31            android:exported="true"
+31-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:23:17-40
+32            android:label="@string/titre_ModifEspace" />
+32-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:22:17-58
+33        <activity
+33-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:24:9-27:42
+34            android:name="com.example.projetandroid_renard.AjoutEspace"
+34-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:25:17-44
+35            android:exported="true"
+35-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:27:17-40
+36            android:label="@string/titre_AjoutEspace" />
+36-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:26:17-58
+37        <activity
+37-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:28:9-31:42
+38            android:name="com.example.projetandroid_renard.Carrousel"
+38-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:29:17-42
+39            android:exported="true"
+39-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:31:17-40
+40            android:label="@string/titre_Carrousel" />
+40-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:30:17-56
+41        <activity
+41-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:32:9-35:42
+42            android:name="com.example.projetandroid_renard.AjoutBatiment"
+42-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:33:17-46
+43            android:exported="true"
+43-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:35:17-40
+44            android:label="@string/titre_AjoutBatiment" />
+44-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:34:17-60
+45        <activity
+45-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:36:9-40:42
+46            android:name="com.example.projetandroid_renard.Page_Espace"
+46-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:37:17-44
+47            android:background="#4D4E4E"
+47-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:39:17-45
+48            android:exported="true"
+48-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:40:17-40
+49            android:label="@string/titre_Page_Espace" />
+49-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:38:17-58
+50        <activity
+50-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:41:9-51:20
+51            android:name="com.example.projetandroid_renard.MainActivity"
+51-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:42:17-45
+52            android:background="#4D4E4E"
+52-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:44:17-45
+53            android:exported="true"
+53-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:45:17-40
+54            android:label="@string/titre_MainActivity" >
+54-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:43:17-59
+55            <intent-filter>
+55-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:46:13-50:29
+56                <action android:name="android.intent.action.MAIN" />
+56-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:47:17-68
+56-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:47:25-66
+57
+58                <category android:name="android.intent.category.LAUNCHER" />
+58-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:49:17-76
+58-->C:\Users\guill\OneDrive\Documents\fac S5\ProjetAndroid_Renard\app\src\main\AndroidManifest.xml:49:27-74
+59            </intent-filter>
+60        </activity>
+61
+62        <provider
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\guill\.gradle\caches\transforms-3\aea58940fd4a6ba5ed28e96cbdaa929c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+63            android:name="androidx.startup.InitializationProvider"
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\guill\.gradle\caches\transforms-3\aea58940fd4a6ba5ed28e96cbdaa929c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+64            android:authorities="com.example.projetandroid_renard.androidx-startup"
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\guill\.gradle\caches\transforms-3\aea58940fd4a6ba5ed28e96cbdaa929c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+65            android:exported="false" >
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\guill\.gradle\caches\transforms-3\aea58940fd4a6ba5ed28e96cbdaa929c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+66            <meta-data
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\guill\.gradle\caches\transforms-3\aea58940fd4a6ba5ed28e96cbdaa929c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\guill\.gradle\caches\transforms-3\aea58940fd4a6ba5ed28e96cbdaa929c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+68                android:value="androidx.startup" />
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\guill\.gradle\caches\transforms-3\aea58940fd4a6ba5ed28e96cbdaa929c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+69            <meta-data
+69-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\guill\.gradle\caches\transforms-3\a47ea12ec9bae945b2b2a73dd8184479\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+70                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+70-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\guill\.gradle\caches\transforms-3\a47ea12ec9bae945b2b2a73dd8184479\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+71                android:value="androidx.startup" />
+71-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\guill\.gradle\caches\transforms-3\a47ea12ec9bae945b2b2a73dd8184479\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+72        </provider>
+73    </application>
+74
+75</manifest>

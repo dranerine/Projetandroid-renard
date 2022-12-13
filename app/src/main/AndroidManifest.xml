@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="com.example.projetandroid_renard">
+
+    <application
+            android:allowBackup="true"
+            android:icon="@mipmap/ic_launcher"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:supportsRtl="true"
+            android:theme="@style/Theme.ProjetAndroid_Renard">
+        <activity
+                android:name=".ListEspacePorte"
+                android:label="@string/titre_ListEspacePorte"
+                android:exported="true"/>
+        <activity
+                android:name=".ajoutPorteT"
+                android:label="@string/titre_ajoutPorteT"
+                android:exported="true"/>
+        <activity
+                android:name=".ModifEspace"
+                android:label="@string/titre_ModifEspace"
+                android:exported="true"/>
+        <activity
+                android:name=".AjoutEspace"
+                android:label="@string/titre_AjoutEspace"
+                android:exported="true"/>
+        <activity
+                android:name=".Carrousel"
+                android:label="@string/titre_Carrousel"
+                android:exported="true"/>
+        <activity
+                android:name=".AjoutBatiment"
+                android:label="@string/titre_AjoutBatiment"
+                android:exported="true"/>
+        <activity
+                android:name=".Page_Espace"
+                android:label="@string/titre_Page_Espace"
+                android:background="#4D4E4E"
+                android:exported="true"/>
+        <activity
+                android:name=".MainActivity"
+                android:label="@string/titre_MainActivity"
+                android:background="#4D4E4E"
+                android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

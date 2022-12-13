@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Phot\'House</string>
+
+
+    //batiment
+    //ajout batiment
+    <string name="Bati_textAj">Ajouter un nouveau batiment</string>
+    <string name="Bati_boutonValid">Valider</string>
+    <string name="Bati_nom">Nom</string>
+    <string name="Bati_prenom">Description</string>
+    <string name="Bati_toast">Veuillez mettre un nom au batiment</string>
+
+
+    //popup
+    <string name="Bati_popTitre">Bâtiment :</string>
+    <string name="Bati_popTitre2">Titre :</string>
+    <string name="Bati_popBoutonM">modifier le batiment</string>
+    <string name="Bati_popBoutonS">supprimer le batiment</string>
+
+
+    //popupM
+    <string name="Bati_popMbouton">Apporter les modifications</string>
+    <string name="Bati_popMauvais">Le nom est vide veuillez réessayer, avec une valeur nom vide</string>
+
+    //espace
+    //ajout espace
+    <string name="espace_textAj">Ajouter un nouveau espace</string>
+    <string name="espace_boutonValid">Valider</string>
+    <string name="espace_nom">Nom</string>
+    <string name="espace_prenom">Description</string>
+
+    <string name="espace_toastrensNom">Veuillez renseigné un nom pour l\'espace</string>
+    <string name="espace_toastmqPh">Il manque une ou plusieurs photos</string>
+    <string name="espace_toastmarchPas">Cela ne marche pas Error :</string>
+
+
+    //popup
+    <string name="espace_popTitre">Espace :</string>
+    <string name="espace_popTitre2">Titre :</string>
+    <string name="espace_popBoutonM">modifier l\'espace</string>
+    <string name="espace_popBoutonS">supprimer l\'espace</string>
+
+
+    //modifier espace
+    <string name="espace_modifTitre">Modifier cette espace :</string>
+    <string name="espace_toastmarchFonctionP">Chargement de la photo pas réussie ( nom :</string>
+
+    <string name="espace_changerPorte">Changer les portes de l\'espace</string>
+
+
+    //ajout porte
+    <string name="espace_porteChgTitre">Changement de photo</string>
+    <string name="espace_porteFin">Ne pas mettre de porte</string>
+    <string name="espace_porteChg">Changer la photo</string>
+
+    <string name="espace_porteTitrepopupV">Etes-vous sûr de l\emplacement de la porte</string>
+    <string name="espace_porteBoutonV">Mettre la porte </string>
+
+
+    // String des barre de titre
+    <string name="titre_ListEspacePorte">Liste des espaces</string>
+    <string name="titre_ajoutPorteT">Ajout d\'une porte à l\'image</string>
+    <string name="titre_ModifEspace">Modifier l\'espace</string>
+    <string name="titre_AjoutEspace">Ajouter un espace</string>
+    <string name="titre_Carrousel">Visionneur d\'image</string>
+    <string name="titre_AjoutBatiment">Ajouter un nouveau bâtiment</string>
+    <string name="titre_Page_Espace">Liste des espaces</string>
+    <string name="titre_MainActivity">Liste des bâtiments</string>
+
+</resources>

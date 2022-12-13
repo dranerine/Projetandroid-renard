@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Bati_boutonValid">Confirm</string>
+    <string name="Bati_nom">Name</string>
+    <string name="Bati_popBoutonM">MODIFY THE BUILDING</string>
+    <string name="Bati_popBoutonS">DELETE THE BUILDING</string>
+    <string name="Bati_popMauvais">Name is empty please try again, with an empty name value</string>
+    <string name="Bati_popMbouton">Make the changes</string>
+    <string name="Bati_popTitre">Building :</string>
+    <string name="Bati_popTitre2">Title :</string>
+    <string name="Bati_prenom">Description</string>
+    <string name="Bati_textAj">Add a new building</string>
+    <string name="Bati_toast">Please put a name to the building</string>
+    <string name="app_name">Phot\'House</string>
+    <string name="espace_boutonValid">Validate</string>
+    <string name="espace_changerPorte">Change the doors of the space</string>
+    <string name="espace_modifTitre">Edit this space:</string>
+    <string name="espace_nom">Name</string>
+    <string name="espace_popBoutonM">modify the space</string>
+    <string name="espace_popBoutonS">delete the space</string>
+    <string name="espace_popTitre">Space:</string>
+    <string name="espace_popTitre2">Title:</string>
+    <string name="espace_porteBoutonV">Put the door</string>
+    <string name="espace_porteChg">Change photo</string>
+    <string name="espace_porteChgTitre">Photo change</string>
+    <string name="espace_porteFin">Do not put a door</string>
+    <string name="espace_porteTitrepopupV">Are you sure about the location of the door</string>
+    <string name="espace_prenom">Description</string>
+    <string name="espace_textAj">Add a new space</string>
+    <string name="espace_toastmarchFonctionP">Loading of the photo not successful ( name :</string>
+    <string name="espace_toastmarchPas">This does not work Error:</string>
+    <string name="espace_toastmqPh">One or more photos are missing</string>
+    <string name="espace_toastrensNom">Please enter a name for the space</string>
+    <string name="titre_AjoutBatiment">Add a new building</string>
+    <string name="titre_AjoutEspace">Add a space</string>
+    <string name="titre_Carrousel">Image Viewer</string>
+    <string name="titre_ListEspacePorte">List of spaces</string>
+    <string name="titre_MainActivity">List of buildings</string>
+    <string name="titre_ModifEspace">Modify the space</string>
+    <string name="titre_Page_Espace">List of spaces</string>
+    <string name="titre_ajoutPorteT">Adding a door to the image</string>
+</resources>
